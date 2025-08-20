@@ -27,7 +27,8 @@
 
   ### 3. รัน FRONTEND
 - สร้าง แก้ไช .env file ใช้ path ที่ clone project ลงไป
-
+  เช่น ถ้า project อยู่ที่ /xammp/htdocs/myproject
+  ให้แก้ /DD_FE เป็น http://localhost/myproject/routers/
 website มีอยู่ 3 หน้า
 /booklist
 /bookDetail
