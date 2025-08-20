@@ -23,4 +23,12 @@
 
 ### 3. รัน Backend
 - ย้ายไฟล์ PHP ไปไว้ในโฟลเดอร์ `htdocs` ของ XAMPP  
-- ตรวจสอบว่า API สามารถเข้าผ่าน browser ได้ เช่น ใช้ Postman ในการยิง API 
+- ตรวจสอบว่า API สามารถเข้าผ่าน browser ได้ เช่น ใช้ Postman ในการยิง API
+
+  ### 3. รัน FRONTEND
+- สร้าง แก้ไช .env file ใช้ path ที่ clone project ลงไป
+
+website มีอยู่ 3 หน้า
+/booklist
+/bookDetail
+/reading
